@@ -43,7 +43,7 @@ A dashboard covering 17 months of customer and transaction data, built with Matt
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/skills-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/skills-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" alt="Planning: Make-to-order scheduling, Production tracking, Excel; Data: Python, pandas, SQL, PostgreSQL, BigQuery; Dashboards: Power BI, Looker Studio, Streamlit; Machine learning: scikit-learn, Clustering, Churn prediction, Anomaly detection; AI apps: Claude API, ChromaDB, sentence-transformers" width="100%">
+  <img src="assets/skills-light.svg" alt="Planning: Make-to-order scheduling, Production tracking, Excel; Data: Python, pandas, SQL, PostgreSQL, BigQuery; Dashboards: Power BI, Looker Studio, Streamlit; Machine learning: scikit-learn, Clustering, Churn prediction, Anomaly detection; AI apps: Claude API, ChromaDB, sentence-transformers, Vercel" width="100%">
 </picture>
 
 ## Get in touch
