@@ -20,9 +20,9 @@ I work as a supply chain technician. My job is to turn delivery dates, line capa
 </picture>
 </a>
 
-Pick two League of Legends champions and get a lane briefing. The app reads both champions' abilities from Riot's official data for the current patch, retrieves matching tips from a vector database, and asks Claude for a structured answer.
+Pick two League of Legends champions and get a lane briefing. The app reads both champions' abilities from Riot's official data for the current patch, adds the tips that fit the matchup, and asks Claude for a structured answer.
 
-[Code](https://github.com/datarthur/lol-matchup-coach) · [Live app](https://lol-matchup-coach.streamlit.app)
+[Code](https://github.com/datarthur/lol-matchup-coach) · [Live app](https://lol-matchup-coach-dun.vercel.app)
 
 <a href="https://github.com/neobank-analytics/neobank-analytics">
 <picture>
